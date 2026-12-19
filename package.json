@@ -1,0 +1,10 @@
+{
+  "name": "browser-pdf-sign-flatten-merge-specs",
+  "version": "1.0.0",
+  "description": "CC0 reference: PDF display-to-PDF coordinate mapping (crop box + 0/90/180/270 rotation) for placing signatures, a 1-based page range parser, merge/split/reorder page-list helpers and free/pro gating rules (from SignDrop by CrispSuite).",
+  "license": "CC0-1.0",
+  "type": "module",
+  "private": true,
+  "homepage": "https://signdrop.crispsuite.com",
+  "scripts": { "test": "bun test" }
+}
